@@ -1,0 +1,68 @@
+-pwd
+-whoami
+-date(date +%H)
+-ls,lt.ls -lh
+-cat
+-less filename(Search in File )
+-more filename(Terminal Pager)
+touch filename
+-rm filename
+-nano filename(cat >(remove previous data and update data) cat>>(if data of 1 file add to 2 file))
+-mkdir foldername
+-rmdir foldername
+-cd(relative path/root path,cd .. cd/)
+-cp
+-mv
+-head -n number filename(Display specific number of lines in file from Top)
+-tail -number filname(Display specific number of lines in file from bottom)
+-sort filename
+-sort -rfilename
+-sort filname | uniq
+-split -l number filename(It is split file in to multiple files)
+-grep word filename(Search words in a file)
+-egrep word1|word2 filename(Search multiple words in a file)
+-Wildcard *(search for a file ){}(Range)
+-shuf filename(Shufle content in a file)
+-wc -l filename(Return number of lines in a file)
+-cmp fileA fileB
+-diff fileA fileB
+-find ./ -name filename,locate,updatedb
+-history
+- --help
+- man
+-bc(calculator)
+-cal
+-uptime
+
+-script
+-gzip -k filename(Compress)
+-gunzip filename(unzip)
+-tar -czf filename foldername/(compress folder)
+- tar -xzf filename(decompress folder)
+- zip myfiles.zip fileA fileB(Compress multiple files)
+-unzip -l filename(unzip multiple)
+-wget url(file download from internet)
+-curl url(for api call)
+-yum (install applications)
+
+-rpm -qa | grep filename(show the application or file present on a system)
+-systemctl start/stop servicename
+-printenv(show all existing enviornment variable)
+-export(for set enviornment variable but its temp)
+-source filename (for set enviornment variable but its permenant)
+-awk -F (seprator) '{Print $word}' filename(extract name of column)
+-sed -n '5P'filename(print specific line from a file)
+-sed "s/from/to/g" file name(replace words)
+-tr [:lower:][:upper:] < filename
+
+-tr -d word <filename (delete word)
+-truncate -s size(50MB) filename
+-su username
+-ssh username@ipaddress(access remote server)
+-scp filename username@ipaddress: /home/folder(transfer file in the remote server)
+-chmod a,u,o,g +/- filename(change permission)
+-chown username filename(change onwership)
+-chgrp username filename(change group)
+-free (check memory info)
+-top (check memory percent and CPU utilization)
+-du (check disk utilization)
